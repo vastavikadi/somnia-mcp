@@ -10,8 +10,17 @@ This is the Somnia MCP server implementation. It provides various tools and reso
 - Fetch transaction details
 - Modular architecture for easy extension and customization
 
-## Getting Started
+## What can be Built on Top of Somnia MCP Server?
+The Somnia MCP server provides a robust foundation for building various applications and services, including:
 
+- Decentralized finance (DeFi) applications
+- Non-fungible token (NFT) marketplaces
+- Blockchain explorers
+- Wallets and portfolio trackers
+- Custom analytics and reporting tools
+- Even AI assistants that can interact with blockchain data ( AI AGENTS )
+
+## Getting Started
 To get started with the Somnia MCP server, follow these steps:
 
 1. Clone the repository:
