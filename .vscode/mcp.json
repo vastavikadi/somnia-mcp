@@ -1,0 +1,22 @@
+{
+    "servers": {
+        "somniamcp": {
+            "type": "stdio",
+            "command": "node",
+            "args": [
+                "build/server.js"
+            ],
+            "dev": {
+                "watch": "src//*.ts",
+                "debug": {
+                    "type": "node"
+                }
+            },
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "authToken": "${env:AUTH_TOKEN}",
+            }
+        }
+    },
+    "inputs": []
+}
